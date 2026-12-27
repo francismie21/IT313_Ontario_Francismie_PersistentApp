@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Campus Connect",
+    "slug": "campus-connect-persistent",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#19164B"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.ontario.campusconnectpersistent"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-sqlite"
+    ]
+  }
+}
